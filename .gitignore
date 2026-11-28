@@ -1,0 +1,8 @@
+build/
+.bugbuster/
+*.o
+*.a
+*.dSYM/
+*.jsonl
+.DS_Store
+bugbuster
