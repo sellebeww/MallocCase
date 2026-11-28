@@ -1,8 +1,8 @@
-# MllocCas
+# MallocCase
 
 **Memory debugging and runtime tracing for C.**
 
-MllocCas combines tracked heap allocations, function traces, and compiler sanitizers in a single run. The `bugbuster` CLI generates an interactive HTML report and a JSON summary for C programs on macOS and Linux.
+MallocCase combines tracked heap allocations, function traces, and compiler sanitizers in a single run. The `bugbuster` CLI generates an interactive HTML report and a JSON summary for C programs on macOS and Linux.
 
 ## Key Features
 
